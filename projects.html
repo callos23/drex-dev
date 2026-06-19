@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — John Edtrix Callos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">JEC</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="projects.html" class="active">Projects</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="page-hero reveal">
+  <div class="section-label" style="justify-content:center;display:flex">Projects</div>
+  <h1 class="section-title">Things I've built</h1>
+  <p style="color:var(--muted);max-width:480px;margin:0 auto;font-size:17px;">
+    A collection of projects that reflect my growth as a developer — from first experiments to structured applications.
+  </p>
+</div>
+
+<section class="section" style="padding-top:40px">
+  <div class="section-inner">
+    <div class="projects-grid">
+
+      <div class="project-card reveal">
+        <span class="project-tag">Web</span>
+        <h3 class="project-title">Portfolio Website</h3>
+        <p class="project-desc">My personal developer portfolio — the site you're viewing right now. Designed to be clean, fast, and professional, showcasing my work and identity as a developer.</p>
+        <div class="project-tech">
+          <span class="tech-pill">HTML</span>
+          <span class="tech-pill">CSS</span>
+        </div>
+        <span class="project-arrow">↗</span>
+      </div>
+
+      <div class="project-card reveal">
+        <span class="project-tag">Database</span>
+        <h3 class="project-title">Student Information System</h3>
+        <p class="project-desc">A relational database system for managing student records, enrollment, and grades. Designed with normalized tables and efficient query structures.</p>
+        <div class="project-tech">
+          <span class="tech-pill">SQL</span>
+          <span class="tech-pill">Database Design</span>
+        </div>
+        <span class="project-arrow">↗</span>
+      </div>
+
+      <div class="project-card reveal">
+        <span class="project-tag">Web</span>
+        <h3 class="project-title">Gaming Website</h3>
+        <p class="project-desc">A website built around gaming content — achievements, highlights, and gaming culture, grinding an gaming acc, piloting,  A passion project that combined my love for gaming and web development.</p>
+        <div class="project-tech">
+          <span class="tech-pill">HTML</span>
+          <span class="tech-pill">CSS</span>
+        </div>
+        <span class="project-arrow">↗</span>
+      </div>
+
+    </div>
+
+    <!-- Coming soon -->
+    <div class="card reveal" style="margin-top:48px;text-align:center;padding:56px 36px">
+      <div style="font-size:36px;margin-bottom:16px">🚧</div>
+      <h3 style="font-family:var(--font-head);font-size:24px;color:#fff;margin-bottom:10px">More coming soon</h3>
+      <p style="color:var(--muted);max-width:380px;margin:0 auto;font-size:15px">
+        Currently working on new projects. Check back soon or reach out if you want to collaborate on something.
+      </p>
+      <a href="contact.html" class="btn btn-primary" style="margin-top:28px;display:inline-flex">Let's build something →</a>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 <span>John Edtrix Callos</span> · Built with HTML & CSS · Polytechnic Institute of Tabaco</p>
+</footer>
+
+<script>
+  const obs = new IntersectionObserver(els => {
+    els.forEach(el => { if (el.isIntersecting) el.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+</script>
+</body>
+</html>

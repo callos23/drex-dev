@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — John Edtrix Callos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">JEC</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html" class="active">About</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="page-hero">
+  <div class="section-label" style="justify-content:center;display:flex">About</div>
+  <h1 class="section-title">The person behind the code</h1>
+  <p style="color:var(--muted);max-width:480px;margin:0 auto;font-size:17px;">
+    A curious student from Polytechnic Institute of Tabaco who found a passion for building things on the web.
+  </p>
+</div>
+
+<section class="section" style="padding-top:40px">
+  <div class="section-inner">
+    <div class="about-grid reveal">
+
+      <!-- Aside -->
+      <div class="about-aside">
+        <img src="rex.jpg" alt="John Edtrix Callos" class="about-photo">
+        <div class="card" style="padding:24px">
+          <div class="section-label" style="margin-bottom:16px">Interests</div>
+          <div class="tag-list">
+            <span class="tag">💻 Web Dev</span>
+            <span class="tag">🎮 Gaming</span>
+            <span class="tag">🗄️ Databases</span>
+            <span class="tag">📚 Learning</span>
+            <span class="tag">⚡ Tech</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main content -->
+      <div>
+        <div class="card reveal" style="margin-bottom:24px">
+          <div class="section-label" style="margin-bottom:12px">Who I Am</div>
+          <p style="color:var(--muted);font-size:16px;line-height:1.8;margin-bottom:16px">
+            Hey! I'm <strong style="color:#fff">John Edtrix Callos</strong> — a student developer from Polytechnic Institute of tabaco who genuinely enjoys building things. My journey started with curiosity about how websites are made, and that spark quickly turned into a real pursuit.
+          </p>
+          <p style="color:var(--muted);font-size:16px;line-height:1.8">
+            I enjoy programming, gaming, web development, and learning new technologies. Outside of coding, I bring the same competitive mindset from gaming into problem-solving  patience, strategy, and a drive to improve.
+          </p>
+        </div>
+
+        <div class="card reveal" style="margin-bottom:24px">
+          <div class="section-label" style="margin-bottom:20px">Skills</div>
+          <div style="display:flex;flex-direction:column;gap:20px">
+            <div>
+              <div style="display:flex;justify-content:space-between;margin-bottom:8px">
+                <span style="font-weight:600;color:#fff">HTML</span>
+                <span style="color:var(--accent);font-size:14px">50%</span>
+              </div>
+              <div class="skill-bar-wrap">
+                <div class="skill-bar" style="width:50%"></div>
+              </div>
+            </div>
+            <div>
+              <div style="display:flex;justify-content:space-between;margin-bottom:8px">
+                <span style="font-weight:600;color:#fff">CSS</span>
+                <span style="color:var(--accent);font-size:14px">40%</span>
+              </div>
+              <div class="skill-bar-wrap">
+                <div class="skill-bar" style="width:40%"></div>
+              </div>
+            </div>
+            <div>
+              <div style="display:flex;justify-content:space-between;margin-bottom:8px">
+                <span style="font-weight:600;color:#fff">SQL</span>
+                <span style="color:var(--accent);font-size:14px">25%</span>
+              </div>
+              <div class="skill-bar-wrap">
+                <div class="skill-bar" style="width:25%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Timeline -->
+        <div class="card reveal">
+          <div class="section-label" style="margin-bottom:28px">Journey</div>
+          <div class="timeline">
+            <div class="tl-item">
+              <div class="tl-dot"></div>
+              <div class="tl-year">2024</div>
+              <div class="tl-title">Started Web Development</div>
+              <p class="tl-body">Discovered HTML and CSS. Built my first static pages and fell in love with turning code into visual experiences.</p>
+            </div>
+            <div class="tl-item">
+              <div class="tl-dot"></div>
+              <div class="tl-year">2025</div>
+              <div class="tl-title">Databases & Beyond</div>
+              <p class="tl-body">Created my first database projects using SQL. Built a Student Information System and began connecting front-end with data.</p>
+            </div>
+            <div class="tl-item">
+              <div class="tl-dot"></div>
+              <div class="tl-year">2026</div>
+              <div class="tl-title">Building a Portfolio</div>
+              <p class="tl-body">Focused on crafting real-world projects, improving design skills, and preparing to contribute professionally in tech.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 <span>John Edtrix Callos </span> · Built with HTML & CSS · Polytechnic Institute of Tabaco</p>
+</footer>
+
+<script>
+  const obs = new IntersectionObserver(els => {
+    els.forEach(el => { if (el.isIntersecting) el.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+</script>
+</body>
+</html>

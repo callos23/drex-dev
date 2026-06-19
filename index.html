@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google-site-verification" content="64d8ab929dc680b7" />
+  <title>John Edtrix Callos — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="index.html" class="nav-logo">JEC</a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid">
+    <div class="hero-text">
+      <div class="hero-eyebrow"><span></span> Available for opportunities</div>
+      <h1>John Edtrix<br><em>Callos</em></h1>
+      <p class="hero-sub">Student · Gamer · Future Web Developer. Building clean, purposeful web experiences one project at a time.</p>
+      <div class="hero-cta">
+        <a href="projects.html" class="btn btn-primary">View Projects →</a>
+        <a href="contact.html" class="btn btn-ghost">Get in Touch</a>
+      </div>
+    </div>
+    <div class="hero-img-wrap">
+      <div class="hero-img-ring">
+        <img src="drex.jpg" alt="John Edtrix Callos">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS STRIP -->
+<div class="stats-strip">
+  <div class="stat-item reveal">
+    <div class="stat-num">5</div>
+    <div class="stat-label">Projects Built</div>
+  </div>
+  <div class="stat-item reveal">
+    <div class="stat-num">150</div>
+    <div class="stat-label">Hours Coding</div>
+  </div>
+  <div class="stat-item reveal">
+    <div class="stat-num">850+</div>
+    <div class="stat-label">Gaming Hours</div>
+  </div>
+</div>
+
+<!-- MISSION -->
+<section class="section">
+  <div class="section-inner">
+    <div class="mission-grid reveal">
+      <div>
+        <div class="section-label">Mission</div>
+        <p class="mission-quote">Becoming a developer who builds things that <em>actually matter.</em></p>
+      </div>
+      <div>
+        <p class="mission-body">My goal is to become a skilled developer, create useful applications, and continuously improve my knowledge in technology. I believe in learning by doing every project is a step forward, every bug is a lesson.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section" style="padding-top:0">
+  <div class="section-inner">
+    <div class="section-label reveal">Skills</div>
+    <h2 class="section-title reveal">What I work with</h2>
+    <p class="section-sub reveal">Technologies I've been building with since I started my journey in 2024.</p>
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <div class="skill-icon">🌐</div>
+        <div class="skill-name">HTML</div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar" style="width:50%"></div>
+        </div>
+        <div class="skill-pct">50%</div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-icon">🎨</div>
+        <div class="skill-name">CSS</div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar" style="width:40%"></div>
+        </div>
+        <div class="skill-pct">40%</div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-icon">🗄️</div>
+        <div class="skill-name">SQL</div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar" style="width:25%"></div>
+        </div>
+        <div class="skill-pct">25%</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 <span>John Edtrix Callos</span> · Built with HTML & CSS · Polytechnic Institute of Tabaco</p>
+</footer>
+
+<script>
+  const obs = new IntersectionObserver(els => {
+    els.forEach(el => { if (el.isIntersecting) el.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
